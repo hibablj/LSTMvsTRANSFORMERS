@@ -1,5 +1,5 @@
 # LSTM VS TRANSFORMER: Predicting Stock Movement Using News Embeddings
-
+![Poster](poster.png)
 ## Research Question
 
 Do text embeddings from an **LSTM with Attention** or a **Transformer built from scratch** provide better predictive power for next-day stock movement when trained on financial news headlines?
